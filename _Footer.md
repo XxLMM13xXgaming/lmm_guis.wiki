@@ -1,1 +1,1 @@
-This is for the Dark Theme!
+Use sidebar to go through different themes!
