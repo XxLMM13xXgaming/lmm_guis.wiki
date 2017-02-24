@@ -8,18 +8,18 @@ This will paint a frame with a title AND add a close button!
 
 _Preview:_
 
-`local DFrame = vgui.Create( "DFrame" )`
+`local DFrame = vgui.Create( "DFrame" )
 
-`DFrame:SetSize( 500, 65 )`
+`DFrame:SetSize( 500, 65 )
 
-`DFrame:SetPos(0,0)`
+`DFrame:SetPos(0,0)
 
-`DFrame:SetDraggable( true )`
+`DFrame:SetDraggable( true )
 
-`DFrame:MakePopup()`
+`DFrame:MakePopup()
 
-`DFrame:SetTitle( "" )`
+`DFrame:SetTitle( "" )
 
-`DFrame:ShowCloseButton( false )`
+`DFrame:ShowCloseButton( false )
 
-`LMMGUIDarkThemeMain(DFrame, "Testing!")`
+`LMMGUIDarkThemeMain(DFrame, "Testing!")
