@@ -20,3 +20,17 @@ This will paint a button!
 _Preview:_
 
 `LMMGUIDarkThemeBtn(DButton) -- This comes after making a button` 
+
+
+***
+
+# Pictures
+
+_Main Frame_
+![Main Frame](http://i.imgur.com/6F1vjyT.png)
+
+_Frame when close BTN is hovered_
+![Main Frame With Close BTN Hovered](http://i.imgur.com/hbE7x2W.png)
+
+_Frame when test BTN is hovered_
+![Main Frame With Test BTN Hovered](http://i.imgur.com/iw2oboQ.png)
